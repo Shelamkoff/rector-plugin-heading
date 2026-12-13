@@ -22,7 +22,7 @@ function mergeText(left,right){
 /**
  * Create the immutable Heading v2 definition with model-first level controls.
  * @param {{injectStyles?: boolean, css?: string}} [config]
- * @returns {import('../../plugin-kit/types').BlockPluginDefinition<{text:string,level:2|3|4|5|6}>}
+ * @returns {import('@shelamkoff/rector-model/plugin-kit/types').BlockPluginDefinition<{text:string,level:2|3|4|5|6}>}
  */
 export function createHeadingPlugin(config = {}) {
   const toolbox=Object.freeze(HEADING_LEVELS.map(item=>Object.freeze({
