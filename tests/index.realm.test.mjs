@@ -15,7 +15,7 @@ test('heading package exposes immutable H2 to H6 options to application controls
     { level: 6, key: 'h6' },
   ])
   assert.ok(Object.isFrozen(HEADING_LEVELS))
-  assert.ok(HEADING_LEVELS.every(entry => Object.isFrozen(entry) && entry.icon.startsWith('<svg')))
+  assert.ok(HEADING_LEVELS.every(entry => Object.isFrozen(entry) && /^<svg(?:\s|>)/.test(entry.icon)))
 })
 
 class FakeElement {
