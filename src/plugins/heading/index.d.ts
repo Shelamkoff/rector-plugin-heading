@@ -11,3 +11,11 @@ export function createHeadingPlugin(config?: {
     text: string;
     level: 2 | 3 | 4 | 5 | 6;
 }>;
+
+/** Heading metadata for application controls that offer levels H2–H6. */
+export const HEADING_LEVELS: readonly Readonly<{
+    level: 2 | 3 | 4 | 5 | 6;
+    key: string;
+    fallback: string;
+    icon: string;
+}>[];

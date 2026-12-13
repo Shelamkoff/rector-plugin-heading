@@ -6,6 +6,8 @@ import { headingDataSchema } from '@shelamkoff/rector-model/shared/blockSchemas/
 import { acceptsTextPayload, richTextFromPayload } from '@shelamkoff/rector-model/plugins/shared/textConversion.js'
 import { HEADING_ICON, HEADING_LEVELS, HEADING_STYLES } from './metadata.js'
 
+export { HEADING_LEVELS }
+
 function levelLabel(level){
   const item=HEADING_LEVELS.find(entry=>entry.level===level)
   return item??HEADING_LEVELS[0]
